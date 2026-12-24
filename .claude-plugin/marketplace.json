@@ -1,0 +1,8 @@
+{
+  "name": "aegis",
+  "owner": { "name": "Kotbo" },
+  "description": "Outils Aegis pour Claude Code",
+  "plugins": [
+    { "name": "aegis-triage", "source": "./plugins/aegis-triage", "description": "Trie la file de messages Aegis avec /aegis-triage:trier" }
+  ]
+}
